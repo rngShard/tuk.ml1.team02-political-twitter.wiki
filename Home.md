@@ -10,7 +10,7 @@ Task description:
 - Employ a *qualitative analysis* of the embedding (specific language of party, which politicians tweet by themselves, politicians that use language differently than their party, ...)
 - Catch up to latest *research* (e.g. [“Predicting political party affiliation from text”](https://ssc.io/pdf/poltext.pdf))
 
-Supervisor: Alexander Fecke
+Supervisor: Alexander Fecke (alexander.fecke@googlemail.com) 
 ## Timetable
 
 | Date | Subject | Status |
